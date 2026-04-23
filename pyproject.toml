@@ -1,0 +1,20 @@
+[project]
+name = "compartmentalization"
+version = "0.1.0"
+description = "Studying compartmentalization and sample efficiency in language models with variant tokenizations"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.8",
+    "tiktoken",
+    "wandb",
+    "numpy",
+    "matplotlib",
+    "scipy",
+]
+
+[project.optional-dependencies]
+flash = ["flash-attn>=2.8"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends._legacy:_Backend"

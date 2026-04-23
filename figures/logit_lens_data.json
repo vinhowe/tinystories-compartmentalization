@@ -1,0 +1,4519 @@
+{
+  "baseline": {
+    "input_tokens": [
+      "S",
+      "pot",
+      ".",
+      " Spot",
+      " saw",
+      " the",
+      " s",
+      "h",
+      "iny",
+      " car",
+      " and",
+      " s",
+      "a",
+      "id",
+      ","
+    ],
+    "input_comps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": {
+      "embedding": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "4": 2,
+            "2": 2
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "2": 1,
+            "4": 1,
+            "1": 2
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_0": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "3": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "\n",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "5": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_1": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "6": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "5": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " house",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Welfare",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 2,
+            "6": 1,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_2": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "3": 2
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_3": [
+        {
+          "top1_token": "am",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_4": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " red",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " f",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_5": [
+        {
+          "top1_token": "ally",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_6": [
+        {
+          "top1_token": "ally",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        }
+      ],
+      "layer_7": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " b",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ]
+    }
+  },
+  "infonce_l1": {
+    "input_tokens": [
+      "S",
+      "pot",
+      ".",
+      " Spot",
+      " saw",
+      " the",
+      " s",
+      "h",
+      "iny",
+      " car",
+      " and",
+      " s",
+      "a",
+      "id",
+      ","
+    ],
+    "input_comps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": {
+      "embedding": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "2": 1,
+            "7": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " Corpus",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "0": 4
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "3": 1,
+            "2": 1,
+            "1": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "5": 1,
+            "4": 1,
+            "3": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "2": 1,
+            "1": 1,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "5": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "6": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "7": 2,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "4": 1,
+            "6": 1,
+            "5": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "2": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "3": 1,
+            "7": 1,
+            "1": 1,
+            "2": 1
+          }
+        }
+      ],
+      "layer_0": [
+        {
+          "top1_token": "ree",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "5": 2,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": " e",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 3,
+            "5": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " Max",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "6": 2,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " something",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "5": 2,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "5": 1,
+            "7": 1,
+            "3": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 2,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "inal",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "4": 1,
+            "6": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "efully",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 3,
+            "4": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "d",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "0": 3,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "2": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "2": 1,
+            "6": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " which",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "5": 1,
+            "3": 1
+          }
+        }
+      ],
+      "layer_1": [
+        {
+          "top1_token": "ees",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 2,
+            "5": 1,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": " Tomas",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 2,
+            "4": 1,
+            "5": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "4": 3,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " celebrity",
+          "top1_comp": 7,
+          "top5_comp_dist": {
+            "7": 1,
+            "0": 1,
+            "5": 1,
+            "3": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " whole",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "4": 1,
+            "0": 2,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "5": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "5": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " thing",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "0": 1,
+            "4": 1,
+            "1": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "eless",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "5": 2,
+            "6": 2
+          }
+        },
+        {
+          "top1_token": "d",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "4": 1,
+            "0": 1,
+            "6": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "1": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 1,
+            "0": 3,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "ight",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 2,
+            "2": 1,
+            "0": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " but",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "4": 1,
+            "3": 1,
+            "7": 1,
+            "0": 1
+          }
+        }
+      ],
+      "layer_2": [
+        {
+          "top1_token": "get",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 2,
+            "5": 1,
+            "0": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "3": 1,
+            "7": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "0": 2,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "ienne",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 2,
+            "3": 1,
+            "0": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " same",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "5": 1,
+            "4": 1,
+            "2": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 2
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "6": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " thing",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "4": 1,
+            "3": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " abuse",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 3,
+            "2": 2
+          }
+        },
+        {
+          "top1_token": "d",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "2": 1,
+            "5": 1,
+            "7": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " shenan",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "7": 2,
+            "1": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 1,
+            "5": 2,
+            "1": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " Commonwealth",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "1": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "ash",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "4": 2,
+            "3": 2
+          }
+        }
+      ],
+      "layer_3": [
+        {
+          "top1_token": "get",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "0": 3,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "3": 1,
+            "7": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 2,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "4": 2,
+            "0": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "anas",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "2": 1,
+            "7": 1,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": " same",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 2,
+            "4": 1,
+            "0": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "og",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 2,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " thing",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "1": 2,
+            "7": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " subscriber",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "2": 3,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " eas",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "6": 1,
+            "3": 1,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": "TPP",
+          "top1_comp": 7,
+          "top5_comp_dist": {
+            "7": 1,
+            "3": 1,
+            "1": 1,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "7": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " Mastery",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "7": 2,
+            "3": 2
+          }
+        },
+        {
+          "top1_token": "idents",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "6": 1,
+            "4": 1,
+            "3": 2
+          }
+        }
+      ],
+      "layer_4": [
+        {
+          "top1_token": "get",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "0": 3,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 2,
+            "6": 2,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "3": 2,
+            "6": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": "ound",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 2,
+            "0": 1,
+            "6": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "1": 2,
+            "5": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "5": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "1": 2
+          }
+        },
+        {
+          "top1_token": " thing",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "6": 1,
+            "4": 1,
+            "1": 2
+          }
+        },
+        {
+          "top1_token": "o",
+          "top1_comp": 7,
+          "top5_comp_dist": {
+            "7": 2,
+            "3": 1,
+            "5": 2
+          }
+        },
+        {
+          "top1_token": " thought",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "3": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "6": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "5": 1,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "0": 1,
+            "1": 1,
+            "3": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "3": 2,
+            "5": 1,
+            "1": 1
+          }
+        }
+      ],
+      "layer_5": [
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "5": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "0": 1,
+            "4": 1,
+            "6": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "5": 1,
+            "3": 2
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 3,
+            "0": 2
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "6": 2,
+            "3": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "5": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " thing",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "in",
+          "top1_comp": 7,
+          "top5_comp_dist": {
+            "7": 2,
+            "2": 1,
+            "0": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " thought",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "4": 2,
+            "5": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 1,
+            "3": 1,
+            "1": 1,
+            "0": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "1": 1,
+            "6": 1,
+            "4": 1,
+            "0": 1
+          }
+        }
+      ],
+      "layer_6": [
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "7": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "1": 1,
+            "3": 1,
+            "4": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "6": 1,
+            "3": 1,
+            "1": 1,
+            "4": 1
+          }
+        }
+      ],
+      "layer_7": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ]
+    }
+  },
+  "trans50_w5": {
+    "input_tokens": [
+      "S",
+      "pot",
+      ".",
+      " Spot",
+      " saw",
+      " the",
+      " s",
+      "h",
+      "iny",
+      " car",
+      " and",
+      " s",
+      "a",
+      "id",
+      ","
+    ],
+    "input_comps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": {
+      "embedding": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "7": 1,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "3": 1,
+            "2": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "1": 1,
+            "2": 1,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "6": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "6": 1,
+            "5": 1,
+            "1": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "6": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "2": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "4": 1,
+            "2": 1,
+            "1": 1,
+            "6": 1
+          }
+        }
+      ],
+      "layer_0": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 2,
+            "6": 2,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " time",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "4": 3,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "4": 1,
+            "1": 1,
+            "2": 1,
+            "8": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 2,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "1": 2,
+            "5": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "2": 1,
+            "1": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "3": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 2,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        }
+      ],
+      "layer_1": [
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "7": 1,
+            "1": 2
+          }
+        },
+        {
+          "top1_token": " side",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 3,
+            "2": 1,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "7": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " side",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 1,
+            "1": 1,
+            "0": 3
+          }
+        },
+        {
+          "top1_token": " her",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 2,
+            "0": 1,
+            "2": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": " two",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "6": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "gue",
+          "top1_comp": 6,
+          "top5_comp_dist": {
+            "6": 2,
+            "0": 1,
+            "4": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "2": 2,
+            "4": 2
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "7": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " h",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "0": 3,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 4,
+          "top5_comp_dist": {
+            "4": 1,
+            "0": 3,
+            "6": 1
+          }
+        }
+      ],
+      "layer_2": [
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " enjoyed",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 1,
+            "1": 2,
+            "5": 1,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 1,
+            "4": 1,
+            "6": 1,
+            "0": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 2,
+          "top5_comp_dist": {
+            "2": 2,
+            "0": 2,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": " two",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " sm",
+          "top1_comp": 5,
+          "top5_comp_dist": {
+            "5": 1,
+            "1": 3,
+            "0": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 2,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "5": 1,
+            "6": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",\"",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 1,
+            "0": 3,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "6": 1,
+            "1": 1
+          }
+        }
+      ],
+      "layer_3": [
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " I",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "2": 1,
+            "6": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 3
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "est",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "3": 1,
+            "4": 1,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_4": [
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "1": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "7": 1
+          }
+        },
+        {
+          "top1_token": " old",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "7": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "1": 2
+          }
+        }
+      ],
+      "layer_5": [
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "7": 2
+          }
+        },
+        {
+          "top1_token": " old",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "2": 1,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "4": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "6": 1,
+            "3": 1
+          }
+        }
+      ],
+      "layer_6": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " d",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " c",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "3": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "1": 1,
+            "4": 1,
+            "7": 1
+          }
+        }
+      ],
+      "layer_7": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ]
+    }
+  },
+  "cont2_75_w1": {
+    "input_tokens": [
+      "S",
+      "pot",
+      ".",
+      " Spot",
+      " saw",
+      " the",
+      " s",
+      "h",
+      "iny",
+      " car",
+      " and",
+      " s",
+      "a",
+      "id",
+      ","
+    ],
+    "input_comps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": {
+      "embedding": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Pace",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "2": 1,
+            "4": 1,
+            "5": 2
+          }
+        },
+        {
+          "top1_token": ".",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 2
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "7": 2,
+            "3": 2
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_0": [
+        {
+          "top1_token": "S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "2": 2
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "7": 3
+          }
+        },
+        {
+          "top1_token": "\n",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " bark",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "3": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " saw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": "ronic",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 1,
+            "5": 2,
+            "1": 2
+          }
+        },
+        {
+          "top1_token": " car",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ve",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " but",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_1": [
+        {
+          "top1_token": " hiding",
+          "top1_comp": 3,
+          "top5_comp_dist": {
+            "3": 1,
+            "0": 4
+          }
+        },
+        {
+          "top1_token": "pot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "3": 2,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " S",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "3": 2,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " how",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "MY",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 3,
+            "0": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " driver",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " but",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        }
+      ],
+      "layer_2": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "4": 1
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "5": 1,
+            "3": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": "aw",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "Seeing",
+          "top1_comp": 1,
+          "top5_comp_dist": {
+            "1": 3,
+            "4": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " driver",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " but",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ],
+      "layer_3": [
+        {
+          "top1_token": "ure",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": " T",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "1": 1,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " that",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "1": 1
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " th",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "6": 1,
+            "5": 1
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "2": 1
+          }
+        },
+        {
+          "top1_token": " s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "6": 1
+          }
+        }
+      ],
+      "layer_4": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "4": 1,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": " I",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "e",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " th",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " he",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 3,
+            "1": 1,
+            "6": 1
+          }
+        }
+      ],
+      "layer_5": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " is",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " th",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "6": 1,
+            "4": 1,
+            "1": 1
+          }
+        }
+      ],
+      "layer_6": [
+        {
+          "top1_token": "ure",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "'s",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " He",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " the",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "ir",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " th",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 2,
+            "4": 1,
+            "3": 1,
+            "6": 1
+          }
+        }
+      ],
+      "layer_7": [
+        {
+          "top1_token": "uddenly",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " w",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " Spot",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " b",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "h",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "iny",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " ",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " and",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " wanted",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "a",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": "id",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 4,
+            "3": 1
+          }
+        },
+        {
+          "top1_token": ",",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        },
+        {
+          "top1_token": " \"",
+          "top1_comp": 0,
+          "top5_comp_dist": {
+            "0": 5
+          }
+        }
+      ]
+    }
+  }
+}

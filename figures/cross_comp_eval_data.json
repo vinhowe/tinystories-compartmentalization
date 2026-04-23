@@ -1,0 +1,927 @@
+{
+  "baseline": [
+    {
+      "step": 501,
+      "val_loss": 2.1010516703128816,
+      "cross_loss": 2.3499762016534804,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5057797074317931,
+      "cross_loss": 1.987258085012436,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3472638547420501,
+      "cross_loss": 1.7959804821014405,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2472065925598144,
+      "cross_loss": 1.7045152163505555,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.196322065591812,
+      "cross_loss": 1.6642747324705125,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 10% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.076624923944473,
+      "cross_loss": 2.0975507158041,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.4829716622829436,
+      "cross_loss": 1.6398570111393929,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3300170660018922,
+      "cross_loss": 1.4971381986141206,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.231465607881546,
+      "cross_loss": 1.4092432162165642,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.18152676820755,
+      "cross_loss": 1.3601508077979088,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 10% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.136382681131363,
+      "cross_loss": 2.1411039358377457,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5384893000125885,
+      "cross_loss": 1.646897403895855,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3755147457122803,
+      "cross_loss": 1.3922554138302803,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2782429695129394,
+      "cross_loss": 0.8998688918352127,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2272325694561004,
+      "cross_loss": 0.4564832686260343,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 10% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.231182265281677,
+      "cross_loss": 2.2306921988725663,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.6406506955623628,
+      "cross_loss": 1.66180245667696,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.4587115943431854,
+      "cross_loss": 0.6035511647909879,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.3190207540988923,
+      "cross_loss": 0.24964781126007438,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2579775333404541,
+      "cross_loss": 0.16613588974345475,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 25% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.062776094675064,
+      "cross_loss": 2.10364411175251,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.4681021511554717,
+      "cross_loss": 1.645990692973137,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3214425146579742,
+      "cross_loss": 1.4836093467473983,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2235740423202515,
+      "cross_loss": 1.3735799190402032,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.179962193965912,
+      "cross_loss": 1.314697627723217,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 25% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.1677296102046966,
+      "cross_loss": 2.1673263972997665,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5934585988521577,
+      "cross_loss": 0.46886624380946157,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3832376897335052,
+      "cross_loss": 0.18818988027051092,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2593033909797668,
+      "cross_loss": 0.12592853168956936,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2020911276340485,
+      "cross_loss": 0.10662055835593492,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 25% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.2796148300170898,
+      "cross_loss": 2.263557714223862,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.6888716876506806,
+      "cross_loss": 0.3924246615171432,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.4385032117366792,
+      "cross_loss": 0.16630121820606292,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2820591449737548,
+      "cross_loss": 0.10681301539763809,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2138416767120361,
+      "cross_loss": 0.08510676915990188,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 50% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.0667036056518553,
+      "cross_loss": 2.052915533781052,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5049810230731964,
+      "cross_loss": 0.4714208918064833,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3438623189926147,
+      "cross_loss": 0.13953313801903278,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.234996747970581,
+      "cross_loss": 0.09102927058469504,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1847670793533325,
+      "cross_loss": 0.07483190866536461,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 50% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.1927082359790804,
+      "cross_loss": 2.085904492139816,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5607843399047852,
+      "cross_loss": 0.13199331913841889,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3242193520069123,
+      "cross_loss": 0.06772127473785076,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.1794429153203965,
+      "cross_loss": 0.04908315687294817,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1169901072978974,
+      "cross_loss": 0.04242796239414019,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 50% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.3002535879611967,
+      "cross_loss": 2.1481027764081957,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.6228865802288055,
+      "cross_loss": 0.13029466385254637,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3497143268585206,
+      "cross_loss": 0.06256111919967225,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2053748428821565,
+      "cross_loss": 0.05072517753171269,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.141332021355629,
+      "cross_loss": 0.04029273369465955,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 75% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.0670054495334624,
+      "cross_loss": 2.063899214863777,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.538706886768341,
+      "cross_loss": 0.23852548230439424,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.374765658378601,
+      "cross_loss": 0.1289226558804512,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2545636534690856,
+      "cross_loss": 0.09788089340552687,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1988251864910127,
+      "cross_loss": 0.08482524070423096,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 75% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.222971773147583,
+      "cross_loss": 1.894240700006485,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5729747593402863,
+      "cross_loss": 0.13077068802900613,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3333896577358246,
+      "cross_loss": 0.07450785852503032,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.1910881757736207,
+      "cross_loss": 0.05580548230325803,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.132315918803215,
+      "cross_loss": 0.048484203587286175,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "trans 75% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.3264098823070527,
+      "cross_loss": 1.804189772605896,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.7301108837127686,
+      "cross_loss": 0.12099294013809413,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.4867098927497864,
+      "cross_loss": 0.07392025859677233,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.3302470088005065,
+      "cross_loss": 0.05747891436563805,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2599953293800354,
+      "cross_loss": 0.05051288612768985,
+      "eval_mode": "identical",
+      "use_trans_tok": true
+    }
+  ],
+  "cont2 10% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.077363884449005,
+      "cross_loss": 2.1891243720054625,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.4783917665481567,
+      "cross_loss": 1.7425018018484115,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3312731742858888,
+      "cross_loss": 1.5947288218140603,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2302276194095612,
+      "cross_loss": 1.5012448084354402,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1795261204242706,
+      "cross_loss": 1.455028430223465,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 10% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.123267823457718,
+      "cross_loss": 2.2202443331480026,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5312440752983094,
+      "cross_loss": 1.7597972339391708,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.366629523038864,
+      "cross_loss": 1.5970598444342614,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2595417976379395,
+      "cross_loss": 1.5076302951574325,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.207824593782425,
+      "cross_loss": 1.4606492391228676,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 10% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.2145565271377565,
+      "cross_loss": 2.3023488759994506,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.611707603931427,
+      "cross_loss": 1.8342574375867844,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.4271065056324006,
+      "cross_loss": 1.6558986246585845,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.3067313194274903,
+      "cross_loss": 1.549917686879635,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2492160499095917,
+      "cross_loss": 1.5121919095516205,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 25% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.068308341503143,
+      "cross_loss": 2.170301126241684,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.4784308910369872,
+      "cross_loss": 1.7159911400079728,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.323148065805435,
+      "cross_loss": 1.5652908357977866,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2264836430549622,
+      "cross_loss": 1.4794439667463302,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.179011458158493,
+      "cross_loss": 1.4338427329063415,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 25% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.160682684183121,
+      "cross_loss": 2.2490728372335433,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.559483778476715,
+      "cross_loss": 1.7733947920799256,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3742425680160522,
+      "cross_loss": 1.5937535056471825,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.259658259153366,
+      "cross_loss": 1.484325731098652,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.206102079153061,
+      "cross_loss": 1.4428918969631195,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 25% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.286471724510193,
+      "cross_loss": 2.357179154753685,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.674056601524353,
+      "cross_loss": 1.8757988876104355,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.4631887257099152,
+      "cross_loss": 1.6676567828655242,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.3251392126083374,
+      "cross_loss": 1.5544695413112641,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2618205726146698,
+      "cross_loss": 1.5016738244891166,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 50% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.069234138727188,
+      "cross_loss": 2.1559924739599228,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.465180402994156,
+      "cross_loss": 1.69639042198658,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.307510370016098,
+      "cross_loss": 1.5378534877300263,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2100710809230804,
+      "cross_loss": 1.4423816120624542,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1615458309650422,
+      "cross_loss": 1.3955322897434235,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 50% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.188442850112915,
+      "cross_loss": 2.2623901104927064,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.566769653558731,
+      "cross_loss": 1.7687500470876694,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3649576425552368,
+      "cross_loss": 1.5780605354905128,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.241153472661972,
+      "cross_loss": 1.4620693242549896,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1839805364608764,
+      "cross_loss": 1.414917285144329,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 50% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.29424170255661,
+      "cross_loss": 2.3582316029071806,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.660362958908081,
+      "cross_loss": 1.8559837591648103,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.445037841796875,
+      "cross_loss": 1.6585062053799629,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.29881352186203,
+      "cross_loss": 1.5197882145643233,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.2350062906742096,
+      "cross_loss": 1.4649183893203734,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 75% w1": [
+    {
+      "step": 501,
+      "val_loss": 2.073345160484314,
+      "cross_loss": 2.1469673919677734,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.4633790493011474,
+      "cross_loss": 1.6746649420261384,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3037079870700836,
+      "cross_loss": 1.5053537872433662,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.19391872882843,
+      "cross_loss": 1.3964061626791955,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1450972616672517,
+      "cross_loss": 1.3586062008142472,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 75% w5": [
+    {
+      "step": 501,
+      "val_loss": 2.1841101944446564,
+      "cross_loss": 2.256481112241745,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.5430384755134583,
+      "cross_loss": 1.7539017134904862,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.3454092204570771,
+      "cross_loss": 1.5456082928180694,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2186615407466888,
+      "cross_loss": 1.4227418103814125,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1588984847068786,
+      "cross_loss": 1.3760419759154319,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ],
+  "cont2 75% w10": [
+    {
+      "step": 501,
+      "val_loss": 2.256545388698578,
+      "cross_loss": 2.3181115210056307,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 2001,
+      "val_loss": 1.6124077677726745,
+      "cross_loss": 1.8145033180713654,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 3501,
+      "val_loss": 1.390614128112793,
+      "cross_loss": 1.5953494545817375,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 5001,
+      "val_loss": 1.2525568306446075,
+      "cross_loss": 1.4572222796082497,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    },
+    {
+      "step": 6501,
+      "val_loss": 1.1919634997844697,
+      "cross_loss": 1.4071663275361062,
+      "eval_mode": "continuation",
+      "use_trans_tok": false
+    }
+  ]
+}
